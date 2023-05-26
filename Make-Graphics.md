@@ -25,8 +25,11 @@
 
 3. Hàm `get_env_components`:
 > * Input: ( None)
-> * Output: Một object ( env_components) chứa tất cả các thành phần, thông tin về trạng thái của môi trường.
+> * Output: Một object `env_components` chứa tất cả các thành phần, thông tin về trạng thái của môi trường.
 
 4. Hàm `get_main_player_state`:
 > * Input: `env_components, list_agent, list_data, action = None`
 > * Output: `win, state, new_env_components`
+>    * win: Người chơi có chiến thắng hay không?
+>    * state: Trạng thái tiếp theo của **người chơi chính ** nhận được
+>    * new_env_components: chứa những thay đổi của các thành phần trong môi trường.
