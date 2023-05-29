@@ -33,3 +33,17 @@
 >    * win: Người chơi có chiến thắng hay không?
 >    * state: Trạng thái tiếp theo của **người chơi chính ** nhận được
 >    * new_env_components: chứa những thay đổi của các thành phần trong môi trường.
+
+# Cách sử dụng Hệ thống đồ họa:
+![huongdanDoHoa](https://github.com/tandat17z/ENV/assets/126872123/f9f02500-c57f-46e8-a0a9-905f0d4b47c3)
+
+***
+
+1. **Quan sát một ván đấu của Agent đã chơi:**
+
+![hdDoHoa](https://github.com/tandat17z/ENV/assets/126872123/15e55747-eadd-4fb9-9de8-1daa7f0bcb54)
+
+2. **Người sử dụng chơi trực tiếp:**
+* Gán Agent = "human"
+
+![image](https://github.com/tandat17z/ENV/assets/126872123/76ec52b7-67a9-4bbf-b484-75ed57abc465)
